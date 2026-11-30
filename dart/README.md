@@ -1,6 +1,6 @@
 # Slot Machine Simulator API - Dart/Flutter Client
 
-Slot Machine Simulator generates slot machine reel spins for configurable reels, bet sizes, and spin counts. Every run outputs symbol names and emoji for each reel; paid plans add payout calculations, win tracking, and net profit statistics.
+Slot Machine Simulator generates slot machine reel spins for configurable reels, bet sizes, and spin counts. Every run outputs symbol names and emoji for each reel; paid plans add payout calculations, win tracking, and net profit statistics. Spins use virtual credits for game prototyping: no real money is wagered or paid out. For entertainment purposes only.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_slotmachine.svg)](https://pub.dev/packages/apiverve_slotmachine)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_slotmachine: ^1.2.6
+  apiverve_slotmachine: ^1.2.7
 ```
 
 Then run:
