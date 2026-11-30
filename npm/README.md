@@ -1,6 +1,6 @@
 # Slot Machine Simulator API
 
-Slot Machine Simulator generates slot machine reel spins for configurable reels, bet sizes, and spin counts. Every run outputs symbol names and emoji for each reel; paid plans add payout calculations, win tracking, and net profit statistics.
+Slot Machine Simulator generates slot machine reel spins for configurable reels, bet sizes, and spin counts. Every run outputs symbol names and emoji for each reel; paid plans add payout calculations, win tracking, and net profit statistics. Spins use virtual credits for game prototyping: no real money is wagered or paid out. For entertainment purposes only.
 
 [![npm version](https://img.shields.io/npm/v/@apiverve/slotmachine.svg)](https://www.npmjs.com/package/@apiverve/slotmachine)
 
