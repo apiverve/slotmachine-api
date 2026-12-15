@@ -4,6 +4,6 @@ require_relative "apiverve_slotmachine/client"
 
 module APIVerve
   module Slotmachine
-    VERSION = "1.2.7"
+    VERSION = "1.2.8"
   end
 end
